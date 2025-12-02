@@ -1,0 +1,52 @@
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.main-bg {
+  min-height: 100vh;
+  background: linear-gradient(
+    rgba(255,255,255,0.85), 
+    rgba(255,255,255,0.75)
+  ), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80') center center / cover no-repeat;
+}
+
+.glass-card {
+  background: rgba(255,255,255,0.85);
+  border-radius: 1.2rem;
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,.08);
+  transition: box-shadow 0.2s;
+  backdrop-filter: blur(3px);
+}
+
+.card-link:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+.main-title {
+  color: #375a7f;
+}
+
+.list-group-item.glass-card {
+  background: rgba(255,255,255,0.85) !important;
+  border: none;
+}
+
+.btn-warning, .btn-warning:visited {
+  background-color: #ffd600 !important;
+  color: #333 !important;
+  border: none;
+}
+
+.btn-warning:hover, .btn-warning:focus {
+  background-color: #ffb300 !important;
+  color: #222 !important;
+}
+
+.btn-success {
+  background-color: #4caf50 !important;
+  border: none;
+}
+

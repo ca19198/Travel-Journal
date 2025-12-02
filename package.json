@@ -1,0 +1,16 @@
+{
+  "name": "travel-journal",
+  "version": "1.0.0",
+  "description": "Simple travel journal web app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.16.0"
+  }
+}

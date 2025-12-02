@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= author.name %> | Travel Journal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+  <div class="main-bg">
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="glass-card p-4 mb-4">
+            <h1><%= author.name %></h1>
+            <p><%= author.bio %></p>
+            <h5 class="mt-4">Journal Entries</h5>
+            <% if (posts.length === 0) { %>
+              <p>This author has no posts yet.</p>
+            <% } else { %>
+              <ul class="list-group">
+                <% posts.forEach(post => { %>
+                  <li class="list-group-item bg-transparent border-0">
+                    <a href="/posts/<%= post.id %>" class="card-link"><%= post.title %></a>
+                    <span class="text-muted small"> - <%= post.date ? post.date.toISOString().split('T')[0] : '' %></span>
+                  </li>
+                <% }) %>
+              </ul>
+            <% } %>
+            <a href="/authors" class="btn btn-secondary mt-4">Back to Authors</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
